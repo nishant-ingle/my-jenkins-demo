@@ -3,7 +3,8 @@ pipeline {
         label 'docker-agent-python'
     }
     triggers {
-        pollSCM('H/5 * * * *')
+        // pollSCM('H/5 * * * *')
+        githubPush()
     }
     stages {
         stage('Build') {
