@@ -1,7 +1,7 @@
 import fire
 
 def hello(name="World"):
-    return f"Hello {name}!"
+    return f"Hellow {name}!"
 
 if __name__ == "__main__":
     fire.Fire(hello)
